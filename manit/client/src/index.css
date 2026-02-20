@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-800 font-sans;
+  }
+  h1, h2, h3 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-700 text-white px-4 py-2 rounded-md hover:bg-primary-800 transition-colors duration-200 font-medium text-sm;
+  }
+  .btn-secondary {
+    @apply bg-white text-primary-700 border border-primary-700 px-4 py-2 rounded-md hover:bg-primary-50 transition-colors duration-200 font-medium text-sm;
+  }
+  .btn-danger {
+    @apply bg-red-600 text-white px-4 py-2 rounded-md hover:bg-red-700 transition-colors duration-200 font-medium text-sm;
+  }
+  .card {
+    @apply bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden;
+  }
+  .input-field {
+    @apply w-full border border-gray-300 rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-primary-500 focus:border-transparent;
+  }
+  .tag-badge {
+    @apply inline-block px-2 py-0.5 bg-primary-100 text-primary-700 text-xs font-medium rounded-full;
+  }
+  .tag-badge-gold {
+    @apply inline-block px-2 py-0.5 bg-yellow-100 text-yellow-800 text-xs font-medium rounded-full;
+  }
+  .section-title {
+    @apply text-2xl font-serif font-bold text-gray-900 mb-1;
+  }
+}
